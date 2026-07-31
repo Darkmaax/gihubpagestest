@@ -1,0 +1,1 @@
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('mouseenter',()=>c.style.boxShadow='0 0 25px rgba(25,195,125,.35)'));document.querySelectorAll('.card').forEach(c=>c.addEventListener('mouseleave',()=>c.style.boxShadow='none'));
